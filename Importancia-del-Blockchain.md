@@ -1,1 +1,1 @@
-.
+La tecnología que usamos para el Blockchain cumple varios requisitos muy importantes en la actualidad, permitiéndonos poder contar con maneras nuevasde realizar actividades complejas. Entre las necesidades que cubre el Blockchain encontramos la ciberseguridad, rapidez y simple manera de utilizar.
