@@ -1,1 +1,1 @@
-.
+En este proyecto hemos investigado desde lo más básico hasta lo más complejo de implementar en un Blockchain, habiendo comenzado desde una estructura con  varios puntos de mejora hasta llevarlo a una optimización óptima para la aplicación que decidimos realizar.
