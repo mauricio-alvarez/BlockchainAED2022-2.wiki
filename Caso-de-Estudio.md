@@ -1,1 +1,12 @@
-.
+# Casos de estudio
+Si bien la tecnología **BlockChain** es asociada principalmente a las criptomonedas como bitcoin, Ethereum, etc. Su uso no se limita a estas de hecho, se prevé que en los próximos años muchas corporaciones alrededor del mundo inviertan en servicios técnicos de **BlockChain**. 
+Es en esta situación que resulta de importancia estudiar los casos para los cuales la aplicación de esta tecnología resulte favorable.
+## Sistema de votaciones
+Un sistema de votaciones resulta en un caso importante por las repercusiones que tendría una mala ejecución del mismo, sin embargo, con el uso de tecnologías **BlockChain**, no debería representar un problema.
+ Lo primero que debemos considerar es la transparencia, privacidad y confianza que implica un sistema como este, poder acceder a todos los votos realizados para poder realizar un conteo transparente, sin exponer los datos de los votantes ni de sus votos.
+En la actualidad ya existen plataformas que permitan manejar un caso como el sistema de votaciones (Voatz), quienes toman todas las precauciones que se deben considerar sin poner en riesgo alguno de los principios mencionados (transparencia, privacidad y confianza).
+[Home - Voatz secure and convenient voting anywhere](https://voatz.com/)
+## Transferencias de dinero
+La transferencia de dinero es un tema muy importante en un mundo donde la globalización ha virtualizado casi todas nuestras acciones. El proceso de transferir dinero se hace a diario y cada vez más personas prefieren realizarlo por internet o un aplicativo movil, muchas veces poniéndose en riesgo en que una mala ejecución de su banco los lleve a perder todo. Es en este contexto que el uso de la tecnología **BlockChain** pueda volverse no solo una alternativa, sino una solución.
+Una de las principales razones por la cual muchas empresas ya están implementando esta tecnología en su ecosistema es que está tecnología es también una tecnología de registro distribuido, lo que implica que la información que maneja es replicada, compartida y sincronizada, y finalmente distribuida geográficamente a través de múltiples sitios. Una de las compañías que ya ha implementado el uso de esta tecnología es Everex, una firma con sede en Singapur.
+[Everex — Crypto-powered credit cards with real-time USD Stablecoin settlements for online merchants.](https://everex.io/)
