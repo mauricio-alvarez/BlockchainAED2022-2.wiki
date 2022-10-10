@@ -14,9 +14,11 @@
 |set_precision( )|O(1) |
 |set_max_transaction( )|O(1) |
 |set_prev_hash( )|O(1) |
-|add_transaction( )|O(n + log(n)) |
-|mine( )|O() |
-|calculate_hash( )|O(k) - Complejidad de algoritmo sha-256|
+|add_transaction( )|O(n) + O(j)*O(k)|
+|mine( )|O(j)*O(k)|
+|calculate_hash( )|O(k)|
+O(k): Complejidad de algoritmo sha-256
+O(j): Complejidad del cálculo del valor nonce
 ## BlockChain
 |Método|Complejidad|
 |-----------|-----------------|
