@@ -31,10 +31,10 @@ O(j): Complejidad del cálculo del valor nonce
 ## Merkle Tree
 |Método|Complejidad|
 |-----------|-----------------|
-|IsValid( )| O()|
+|IsValid( )| O(n)|
 |hash( )| O(1) |
 |value( )| O(1) |
 |IsLeaf( )| O(1) |
 |Build( )| O(n) |
-|GetValues_( )| O() |
-|GetAllValues( )| O() |
+|GetValues_( )| O(n) |
+|GetAllValues( )| O(n) |
