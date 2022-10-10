@@ -23,11 +23,10 @@ O(j): Complejidad del cálculo del valor nonce
 ## BlockChain
 |Método|Complejidad|
 |-----------|-----------------|
-|insert( )|O() |
-|modify( )|O() |
-|add_block( )|O() |
-|print_chain( )|O() |
-|size_block( )|O() |
+|insert( )|O(1) |
+|modify( )|O(n) + O(j)*O(k)|
+|print_chain( )|O(n) |
+|size_block( )|O(1) |
 ## Merkle Tree
 |Método|Complejidad|
 |-----------|-----------------|
