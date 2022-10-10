@@ -5,7 +5,7 @@
 ## Block
 |Método|Complejidad|
 |-----------|-----------------|
-|get_hash( )| O() |
+|get_hash( )| O(1) |
 |get_prev_hash( )|O() |
 |get_transactions( )|O() |
 |get_nonce( )|O() |
