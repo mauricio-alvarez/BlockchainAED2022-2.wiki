@@ -18,7 +18,7 @@
 |mine( )|O(j)*O(k)|
 |calculate_hash( )|O(k)|
 
-O(k): Complejidad de algoritmo sha-256\\
+O(k): Complejidad de algoritmo sha-256 \n
 O(j): Complejidad del cálculo del valor nonce
 ## BlockChain
 |Método|Complejidad|
