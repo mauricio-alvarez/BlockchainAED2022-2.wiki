@@ -7,16 +7,16 @@
 |-----------|-----------------|
 |get_hash( )| O(1) |
 |get_prev_hash( )|O(1) |
-|get_transactions( )|O() |
-|get_nonce( )|O() |
-|get_size( )|O() |
-|get_merkleroot( )|O() |
-|set_precision( )|O() |
-|set_max_transaction( )|O() |
-|set_prev_hash( )|O() |
-|add_transaction( )|O() |
+|get_transactions( )|O(n) |
+|get_nonce( )|O(1) |
+|get_size( )|O(1) |
+|get_merkleroot( )|O(1) |
+|set_precision( )|O(1) |
+|set_max_transaction( )|O(1) |
+|set_prev_hash( )|O(1) |
+|add_transaction( )|O(n + log(n)) |
 |mine( )|O() |
-|calculate_hash( )|O() |
+|calculate_hash( )|O(k) - Complejidad de algoritmo sha-256|
 ## BlockChain
 |Método|Complejidad|
 |-----------|-----------------|
